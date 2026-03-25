@@ -1,0 +1,16 @@
+C:\Users\tahir\source\repos\ChatApp\ChatApp\bin\Debug\net6.0-windows\ChatApp.exe
+C:\Users\tahir\source\repos\ChatApp\ChatApp\bin\Debug\net6.0-windows\ChatApp.deps.json
+C:\Users\tahir\source\repos\ChatApp\ChatApp\bin\Debug\net6.0-windows\ChatApp.runtimeconfig.json
+C:\Users\tahir\source\repos\ChatApp\ChatApp\bin\Debug\net6.0-windows\ChatApp.dll
+C:\Users\tahir\source\repos\ChatApp\ChatApp\bin\Debug\net6.0-windows\ChatApp.pdb
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.Form1.resources
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.csproj.GenerateResource.cache
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.AssemblyInfoInputs.cache
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.AssemblyInfo.cs
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.csproj.CoreCompileInputs.cache
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.dll
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\refint\ChatApp.dll
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.pdb
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ChatApp.genruntimeconfig.cache
+C:\Users\tahir\source\repos\ChatApp\ChatApp\obj\Debug\net6.0-windows\ref\ChatApp.dll
